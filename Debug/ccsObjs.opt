@@ -1,0 +1,14 @@
+"./main.o"
+"./ti_msp_dl_config.o"
+"./startup_mspm0g350x_ticlang.o"
+"./Control/Control.o"
+"./Encoder/Encoder.o"
+"./Sensor/Sensor.o"
+"./User/BT/Serial.o"
+"./User/OLED/OLED.o"
+"./User/OLED/OLED_Data.o"
+"./WIT/wit.o"
+"./sys/sys.o"
+-l"./device_linker.cmd"
+-ldevice.cmd.genlibs
+-llibc.a
